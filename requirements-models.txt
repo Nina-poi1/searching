@@ -1,0 +1,11 @@
+-r requirements.txt
+torch==2.13.0
+transformers==5.20.2
+sentence-transformers==6.2.0
+ragas==0.4.3
+langchain-core==0.3.80
+langchain-ollama==0.3.10
+rapidocr-onnxruntime==1.2.3
+onnxruntime==1.32.0
+opencv-python==5.0.0.93
+pillow==11.1.0
